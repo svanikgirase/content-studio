@@ -102,7 +102,10 @@ Command: `npm start -- "How the Pomodoro Technique works" --audience "university
 
 - Post: [`examples/pomodoro-technique-students-guide.md`](examples/pomodoro-technique-students-guide.md)
 - Local trace: [`examples/how-the-pomodoro-technique-works-2026-12-11T14-10-38-733Z.jsonl`](examples/how-the-pomodoro-technique-works-2026-12-11T14-10-38-733Z.jsonl)
-- LangSmith screenshots: `examples/langsmith-*.png`
+- LangSmith screenshots (project `content-studio`):
+  - [`langsmith-1-runs.png`](examples/langsmith-1-runs.png): all runs of the pipeline (nodes + Gemini calls)
+  - [`langsmith-2-traces.png`](examples/langsmith-2-traces.png): the full run (8.24 min) and the short resumed part after human approval
+  - [`langsmith-3-trace-tree.png`](examples/langsmith-3-trace-tree.png): the trace tree, input brief with `demo_loop: true`, and each agent with its Gemini model
 
 What the trace shows: researcher (main article + 3 searches) -> outliner -> writer (4 sections, demo false claim added)
 -> fact-checker round 1: 9 claims, **1 flagged** -> **back to writer** (revision 1) -> fact-checker round 2: 29 claims,
